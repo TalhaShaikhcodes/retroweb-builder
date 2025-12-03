@@ -1,9 +1,5 @@
 // Parse AI responses and extract code blocks
-
-export interface NewPageRequest {
-  slug: string;
-  name: string;
-}
+import { NewPageRequest } from './types';
 
 export interface ParsedResponse {
   message: string;
